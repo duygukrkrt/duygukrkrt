@@ -1,87 +1,65 @@
-
 # Merhaba, ben Duygu! 👋
 
-### Bilgisayar Mühendisliği Öğrencisi | Yazılım Geliştirme
+### Yazılım Geliştirme | Bilgisayar Mühendisliği
 
-Kastamonu Üniversitesi Bilgisayar Mühendisliği 2. sınıf öğrencisiyim. Yazılım geliştirme, siber güvenlik ve yapay zekâ alanlarına ilgi duyuyorum.
+Yazılım geliştirme, siber güvenlik ve yapay zekâ alanlarına ilgi duyuyorum.
 
-Öğrendiklerimi projelere dönüştürmeyi, yeni teknolojiler keşfetmeyi ve kendimi sürekli geliştirmeyi hedefliyorum.
-
----
-
-## 🚀 Hakkımda
-
-- 🎓 Kastamonu Üniversitesi Bilgisayar Mühendisliği 2. sınıf öğrencisiyim.
-- 🔐 Siber Vatan kapsamında siber güvenlik alanında eğitim alıyorum.
-- 💻 Yazılım geliştirme ve algoritmalar üzerine çalışıyorum.
-- 🤖 Yapay zekâ destekli projeler geliştirmekle ilgileniyorum.
-- 🌱 Öğrendiklerimi GitHub üzerinden projelerimle paylaşmaya çalışıyorum.
+Öğrendiklerimi projelere dönüştürmeyi, yeni teknolojiler keşfetmeyi ve kendimi geliştirmeyi hedefliyorum.
 
 ---
 
 ## 🛠️ Teknolojiler ve Araçlar
 
-### Programlama Dilleri
+### 💻 Programlama Dilleri
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white](https://img.shields.io/badge/C-00599C?style=for-the-badge\&logo=c\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white](https://img.shields.io/badge/C%23-68217A?style=for-the-badge\&logo=csharp\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)"/>
+\<p align="left">
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg)" width="42" height="42" alt="C"/>
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg)" width="42" height="42" alt="C#"/>
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg)" width="42" height="42" alt="Python"/>
 \</p>
 
-### Web Teknolojileri
+### 🌐 Web Teknolojileri
 
-\<p>   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge\&logo=wordpress\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/OpenCart-23A8E0?style=for-the-badge&logo=opencart&logoColor=white](https://img.shields.io/badge/OpenCart-23A8E0?style=for-the-badge\&logo=opencart\&logoColor=white)"/> \</p>
+\<p align="left">
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg)" width="42" height="42" alt="HTML5"/>
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg)" width="42" height="42" alt="CSS3"/>
+&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg)" width="42" height="42" alt="JavaScript"/>
+\</p>
 
-### Geliştirme Araçları
+### ⚙️ Geliştirme Araçları
 
-\<p>   \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white](https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge\&logo=xampp\&logoColor=white)"/> \</p>
+\<p align="left">   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg)" width="42" height="42" alt="Git"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg)" width="42" height="42" alt="GitHub"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg)" width="42" height="42" alt="VS Code"/>   \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg)" width="42" height="42" alt="Linux"/> \</p>
 
 ---
 
 ## 🎯 İlgi Alanlarım
 
 - 🔐 Siber Güvenlik
-- 🤖 Yapay Zekâ ve Makine Öğrenmesi
+- 🤖 Yapay Zekâ
 - 💻 Yazılım Geliştirme
 - 🌐 Web Geliştirme
 - 🧩 Algoritmalar ve Veri Yapıları
 
 ---
 
-## 📂 Projelerim
+## 🌱 Şu Anda Öğreniyorum
 
-### 🔹 EngelRadar-AI
-
-Yapay zekâ ve yazılım alanındaki çalışmalarımı içeren projem.
-
-[Projeyi incele](PROJE_REPO_LINKINI_BURAYA_EKLE)
-
----
-
-## 🌱 Şu Anda Kendimi Geliştirdiğim Alanlar
-
-- Python ve algoritma geliştirme
-- Siber güvenlik temelleri
+- Python ve algoritmalar
+- Veri yapıları
+- Siber güvenlik
 - Yapay zekâ uygulamaları
-- Veri yapıları ve algoritmalar
-- Git ve GitHub ile proje yönetimi
 
 ---
 
 ## 📊 GitHub İstatistiklerim
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=duygukrkt&show_icons=true&theme=tokyonight&hide_border=true&locale=tr](https://github-readme-stats.vercel.app/api?username=duygukrkt\&show_icons=true\&theme=tokyonight\&hide_border=true\&locale=tr)" height="160"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=duygukrkt&layout=compact&theme=tokyonight&hide_border=true&locale=tr](https://github-readme-stats.vercel.app/api/top-langs/?username=duygukrkt\&layout=compact\&theme=tokyonight\&hide_border=true\&locale=tr)" height="160"/> \</p>
-
----
-
-## 📫 Benimle İletişime Geç
-
-\<p>   \<a href="LINKEDIN_PROFIL_LINKIN">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a>   \<a href="mailto\:EPOSTA_ADRESIN">     \<img src="[https://img.shields.io/badge/E--posta-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/E--posta-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a> \</p>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=duygukrkt&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=duygukrkt\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="160"/>
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=duygukrkt&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=duygukrkt\&layout=compact\&theme=tokyonight\&hide_border=true)" height="160"/>
+\</p>
 
 ---
 
 \<p align="center">
-&#x20; \<i>Her gün yeni bir şey öğren, üret ve gelişmeye devam et. 💜\</i>
+&#x20; \<i>Öğrenmeye, üretmeye ve geliştirmeye devam! 💜\</i>
 \</p>
