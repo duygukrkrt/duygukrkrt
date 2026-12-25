@@ -1,0 +1,36 @@
+name: Repo listesini güncelle
+
+on:
+  schedule:
+    - cron: "23 5 * * 1" # her pazartesi 08.23 (Türkiye saati)
+  workflow_dispatch: # Actions sekmesinden elle çalıştırmak için
+
+permissions:
+  contents: write # README değişikliğini kaydetmek için
+  issues: write # eksik dosya listesini tek issue'da tutmak için
+
+concurrency:
+  group: repo-listesi
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - name: Testler
+        run: python3 -m unittest discover -s tests
+      - name: README listesini ve issue'yu yenile
+        run: python3 scripts/repolari_guncelle.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Yalnızca değişiklik varsa kaydet
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "Değişiklik yok, commit atılmadı."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "docs: update repo list" -- README.md
+          git push
